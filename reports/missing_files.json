@@ -1,0 +1,9 @@
+{
+  "status": "evidence_based",
+  "missing_or_unverified": [
+    "Google Drive selective download inventory (connector read was interrupted)",
+    "V1/V2/V3 independent training evidence",
+    "trained checkpoints and test logs",
+    "dataset files excluded by explicit instruction"
+  ]
+}

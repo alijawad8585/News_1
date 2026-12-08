@@ -1,0 +1,43 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 42,
+  "umap_grid": [
+    [
+      15,
+      10,
+      0.0
+    ],
+    [
+      50,
+      15,
+      0.0
+    ]
+  ],
+  "sizes": [
+    30,
+    80,
+    150
+  ],
+  "min_samples": [
+    3,
+    10
+  ],
+  "methods": [
+    "eom",
+    "leaf"
+  ],
+  "threads": 4,
+  "min_usable": 50,
+  "min_coverage": 0.5,
+  "max_giant": 0.5,
+  "min_usable_coverage": 0.4,
+  "soft_min": 0.15,
+  "soft_margin": 0.08,
+  "semantic_min": 0.45,
+  "semantic_margin": 0.04,
+  "lexical_min": 0.08,
+  "lexical_margin": 0.015,
+  "anchor_strength": 0.6,
+  "recovery_tolerance": 0.015,
+  "second_pass": false
+}

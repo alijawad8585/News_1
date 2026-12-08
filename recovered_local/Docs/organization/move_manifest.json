@@ -1,0 +1,1227 @@
+﻿[
+    {
+        "original":  "article_links_50k.csv",
+        "destination":  "Scraper_Data/links/article_links_50k.csv",
+        "bytes":  14239235,
+        "sha256":  "4E91C3CE3DEC4A8D22CBC11C3A95C074B1C152E4F5AF8F7C9B0B0395748DC2D0",
+        "moved":  true
+    },
+    {
+        "original":  "article_links_52k.csv",
+        "destination":  "Scraper_Data/links/article_links_52k.csv",
+        "bytes":  6534062,
+        "sha256":  "095931979FB93C972E9148F9AFF1CA58FD1746AC18688FA5AE559C7B6DDC921F",
+        "moved":  true
+    },
+    {
+        "original":  "news_articles_52k.csv",
+        "destination":  "Scraper_Data/scrapped_data.csv",
+        "bytes":  128573465,
+        "sha256":  "128B827668F5536C860738EF0BCB13580F8BBEA34D955633CB76DD52A2765F5E",
+        "moved":  true
+    },
+    {
+        "original":  "new_data.csv",
+        "destination":  "Scraper_Data/intermediate/new_data.csv",
+        "bytes":  126419956,
+        "sha256":  "CC4B7A98E50C47FA2E169FFA934F2AD0529A2D370457DA31506DA141C86AEFB2",
+        "moved":  true
+    },
+    {
+        "original":  "new_data_all_combined.csv",
+        "destination":  "Scraper_Data/intermediate/new_data_all_combined.csv",
+        "bytes":  590123293,
+        "sha256":  "F104FA3C7C7304D2519E91547B36463103D0CC3AB51FEBF6637CBAD347939F1D",
+        "moved":  true
+    },
+    {
+        "original":  "clean_data.csv",
+        "destination":  "Clean_Data/clean_data.csv",
+        "bytes":  112846532,
+        "sha256":  "231638084DDD375DF5E1A688F7F6BED44858F649666179F5E01B29E0A876C05C",
+        "moved":  true
+    },
+    {
+        "original":  "new.py",
+        "destination":  "Scraping/main.py",
+        "bytes":  42584,
+        "sha256":  "43CCDB92A5876FE85EBA14DE928D812F19B6AD1173813E78DB5DF814CF76D37C",
+        "moved":  true
+    },
+    {
+        "original":  "scrape.py",
+        "destination":  "Scraping/legacy/scrape.py",
+        "bytes":  11079,
+        "sha256":  "5576866A1030F03E88D0B9873046963E7AA2D35BE6D7B51115DB562CA3D2E6D0",
+        "moved":  true
+    },
+    {
+        "original":  "check.py",
+        "destination":  "Scraping/check.py",
+        "bytes":  1070,
+        "sha256":  "373DFEBA4B3883F6B97404D151060656B80C647779FEDBCED7910DD317E95371",
+        "moved":  true
+    },
+    {
+        "original":  "cleaning.py",
+        "destination":  "Data_Clean/main.py",
+        "bytes":  4494,
+        "sha256":  "3FFFC6AC0C2293E546A07CAC4BE455B7658745D9D57675C0935CD922FA54B4B3",
+        "moved":  true
+    },
+    {
+        "original":  "augment_clean_articles.py",
+        "destination":  "Data_Clean/augment_clean_articles.py",
+        "bytes":  4474,
+        "sha256":  "BC67B3C9E8A7A4B82449918DA2110BE407A94E05CD75C4CF3C113270B1DDFCEB",
+        "moved":  true
+    },
+    {
+        "original":  "prepare_clean_articles.py",
+        "destination":  "Data_Clean/prepare_clean_articles.py",
+        "bytes":  7632,
+        "sha256":  "FA49CD2FF9102ED4A82F7399DA394836150ECC53DCB2C8006A3BF73D45F87D88",
+        "moved":  true
+    },
+    {
+        "original":  "standardize_missing_values.py",
+        "destination":  "Data_Clean/standardize_missing_values.py",
+        "bytes":  1358,
+        "sha256":  "33D140EC64319655DAC6EA445E8A1136A3ED082E5C420AD11400A4AF7E059E61",
+        "moved":  true
+    },
+    {
+        "original":  "verify_clean_csv.py",
+        "destination":  "Data_Clean/verify_clean_csv.py",
+        "bytes":  1102,
+        "sha256":  "7C102ECCB6594E6F7ED73434753E5149B41C8EB4008668EC2521CA0A0928A0D2",
+        "moved":  true
+    },
+    {
+        "original":  "create_real_training_csv.py",
+        "destination":  "Preprocessing/create_real_training_csv.py",
+        "bytes":  1557,
+        "sha256":  "4AA24927DE7F54B71591BC84EF552D60F1F729D9CC309739D221CC2C55C2A77A",
+        "moved":  true
+    },
+    {
+        "original":  "summarize_articles_local.py",
+        "destination":  "Preprocessing/summarizer.py",
+        "bytes":  5292,
+        "sha256":  "326338C8902EB6053F29EDF54F10D5B97E2370304E19225AF5F40EECB0F64849",
+        "moved":  true
+    },
+    {
+        "original":  "enforce_summary_sentence_limit.py",
+        "destination":  "Preprocessing/enforce_summary_sentence_limit.py",
+        "bytes":  1500,
+        "sha256":  "177FCFE5E527D742916756F7312C4ECE23AA2AFEF96C8958A2BBB638763962CE",
+        "moved":  true
+    },
+    {
+        "original":  "export_summaries_to_json.py",
+        "destination":  "Preprocessing/export_summaries_to_json.py",
+        "bytes":  1735,
+        "sha256":  "2854260116FA4BF6CF3857A499987309462BA260DD98C923D5081BE6E50825E4",
+        "moved":  true
+    },
+    {
+        "original":  "colab_t4_title_content_summarizer.py",
+        "destination":  "Preprocessing/colab/colab_t4_title_content_summarizer.py",
+        "bytes":  7818,
+        "sha256":  "7EE13C8B441632C3E5FE03003706675F5AA75C18E29AC6252349D0EB998A1434",
+        "moved":  true
+    },
+    {
+        "original":  "colab_summarize_articles.ipynb",
+        "destination":  "Preprocessing/colab/colab_summarize_articles.ipynb",
+        "bytes":  6707,
+        "sha256":  "0BD12820303EB283CD343247FED7938972C7537783B2E92C153B9C903A8474BC",
+        "moved":  true
+    },
+    {
+        "original":  "cpu_summary_smoke_test.csv",
+        "destination":  "Processed_Data/smoke_tests/cpu_summary_smoke_test.csv",
+        "bytes":  34860,
+        "sha256":  "10B1AEAF8EAFAA8DF4D7260709BC3DA46FA34530ACF0447157B2516F82C2B14B",
+        "moved":  true
+    },
+    {
+        "original":  "Smmary\\news_with_summaries (1).csv",
+        "destination":  "Processed_Data/summarized_data.csv",
+        "bytes":  528397680,
+        "sha256":  "BDA4A35EADBCBA3DE252399C9215883478BC469E09AA9D77EA9C90A615890152",
+        "moved":  true
+    },
+    {
+        "original":  "Smmary\\news_with_summaries (1).json",
+        "destination":  "Processed_Data/summarized_data.json",
+        "bytes":  139019914,
+        "sha256":  "9A28EE9AB666AD9029090F7720B96073F52C0F44C42D1EDCF82627EB6ACB485A",
+        "moved":  true
+    },
+    {
+        "original":  "Smmary\\News_KMeans_Clustering.ipynb",
+        "destination":  "Clustering/notebooks/legacy/News_KMeans_Clustering.ipynb",
+        "bytes":  37434,
+        "sha256":  "B161B6BA9A72E263109326F55A4FA2A34233C35A660F631E89EF53C188872E1D",
+        "moved":  true
+    },
+    {
+        "original":  "clustering\\News_KMeans_V3_60500_Transformer.ipynb",
+        "destination":  "Clustering/notebooks/News_KMeans_V3_60500_Transformer.ipynb",
+        "bytes":  33529,
+        "sha256":  "0CD54F2B20E84DF3D481F0F2209FDCFC337CAEA847C314341CE3ADAB0B4790D4",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\comparison.csv",
+        "destination":  "Experiments\\Clustering\\comparison.csv",
+        "bytes":  357,
+        "sha256":  "6D4331F49BAA55C9983BDFF7116C1C9477E3279DA7AA667158D370F18CAD9BBC",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\DBSCAN_COMPLETE_REPORT.json",
+        "destination":  "Experiments\\Clustering\\dbscan\\DBSCAN_COMPLETE_REPORT.json",
+        "bytes":  296432,
+        "sha256":  "0DAA6E7506FB712A4F8A19A5E1058C069473C36F38509A38160C2989234EAA8C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Clustering\\config.json",
+        "destination":  "Experiments\\Clustering\\dbscan\\Clustering\\config.json",
+        "bytes":  672,
+        "sha256":  "089C6C12F1B502402F9CF37A5AA494F660480BA54F91EC3246E34E7E8C3B0F1E",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Clustering\\core_sample_indices.npy",
+        "destination":  "Experiments\\Clustering\\dbscan\\Clustering\\core_sample_indices.npy",
+        "bytes":  266400,
+        "sha256":  "7CED6A642CB9F3B3BFFB048322244982597C55C3E47DD2E326463DF195DB4827",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Cluster_Data\\approved_training_candidates.csv",
+        "destination":  "Experiments\\Clustering\\dbscan\\Cluster_Data\\approved_training_candidates.csv",
+        "bytes":  231,
+        "sha256":  "A817CD04739A1CB8C4AD4CFB306A293CE4920A53CFA0D3B28F8E3F011505CC94",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Cluster_Data\\cluster_data.csv",
+        "destination":  "Experiments\\Clustering\\dbscan\\Cluster_Data\\cluster_data.csv",
+        "bytes":  173836378,
+        "sha256":  "7C18B1738660F709CD80113897839A49B08E1B3D34AB2BDAFEFA959FCEBF09A4",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Cluster_Data\\cluster_label_review.csv",
+        "destination":  "Experiments\\Clustering\\dbscan\\Cluster_Data\\cluster_label_review.csv",
+        "bytes":  22868,
+        "sha256":  "54541B380B62E16414F9E808A14BE2655B45FF394984F6EC2182019E723C3A53",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Cluster_Data\\cluster_profiles.csv",
+        "destination":  "Experiments\\Clustering\\dbscan\\Cluster_Data\\cluster_profiles.csv",
+        "bytes":  13468,
+        "sha256":  "35C76497ADBB271B5EA531E845A9CD45B57B6513B345A82D852CE23E9502B4FE",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Cluster_Data\\label_suggestions.csv",
+        "destination":  "Experiments\\Clustering\\dbscan\\Cluster_Data\\label_suggestions.csv",
+        "bytes":  15862,
+        "sha256":  "EF329D560800E26DB8CEFE95B7BD30635FC64516FDB9B65DF248E194723DF3BB",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Cluster_Data\\parameter_experiments.csv",
+        "destination":  "Experiments\\Clustering\\dbscan\\Cluster_Data\\parameter_experiments.csv",
+        "bytes":  1608,
+        "sha256":  "7CD8A555FF9C977B7B33CC2C0F2925F0DED4764FEDF50BC0A7FE97274FEC9D88",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Cluster_Data\\representative_articles.csv",
+        "destination":  "Experiments\\Clustering\\dbscan\\Cluster_Data\\representative_articles.csv",
+        "bytes":  224273,
+        "sha256":  "35D9B007D2E9AA017F9DCFE91C985875789253E8A2B32CBF581F76C181496B53",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Cluster_Data\\summary.json",
+        "destination":  "Experiments\\Clustering\\dbscan\\Cluster_Data\\summary.json",
+        "bytes":  87165,
+        "sha256":  "37781CDE606C41F3B953E2DAEEB52896F67C8372714313DC13D7241067EC1B71",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\figures\\cluster_projection.png",
+        "destination":  "Experiments\\Clustering\\dbscan\\figures\\cluster_projection.png",
+        "bytes":  354342,
+        "sha256":  "7BB103F056EB397637470932D665536AD2E3B5EEC6C9BF2116078AA3323DB3FA",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\figures\\cluster_sizes.png",
+        "destination":  "Experiments\\Clustering\\dbscan\\figures\\cluster_sizes.png",
+        "bytes":  39835,
+        "sha256":  "466745C02B3BE96FB6F87A3F2E1E4075FFE62ED5915AE71DA964E6E8C340A9D6",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\figures\\k_distance.png",
+        "destination":  "Experiments\\Clustering\\dbscan\\figures\\k_distance.png",
+        "bytes":  64517,
+        "sha256":  "B9F14B40349C417E7FDC313B8A49A6674A353A64FE358F1CC091CC681EBD69FA",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\figures\\summary_lengths.png",
+        "destination":  "Experiments\\Clustering\\dbscan\\figures\\summary_lengths.png",
+        "bytes":  27027,
+        "sha256":  "FF20EE2BE26CDE2A0AF82ED7EAD9E31A3023E29E0F833750C1945BEA8BF74781",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\figures\\svd_variance.png",
+        "destination":  "Experiments\\Clustering\\dbscan\\figures\\svd_variance.png",
+        "bytes":  41320,
+        "sha256":  "869DDF4EF750F9CAC08DDF7817B76AF79074D919D9A6C3C775A631CC514D1745",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Preprocessing\\summary.json",
+        "destination":  "Experiments\\Clustering\\dbscan\\Preprocessing\\summary.json",
+        "bytes":  1699,
+        "sha256":  "B4783A5D7BA64E91AF166BFEA0C0469DC6E6674F24B4D4E447BA7AAED3E063FB",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Processed_Data\\excluded_rows.csv",
+        "destination":  "Experiments\\Clustering\\dbscan\\Processed_Data\\excluded_rows.csv",
+        "bytes":  98739,
+        "sha256":  "8A2BD9DD678169286A3AEEF735E0E2C204C1D9E17756CBBFED85B2870927E540",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Processed_Data\\features_svd.npy",
+        "destination":  "Experiments\\Clustering\\dbscan\\Processed_Data\\features_svd.npy",
+        "bytes":  16494976,
+        "sha256":  "90ED42F3E31B1C60B8D79C414E6D259D939771CBC73AD7709D8BA0DB11B0ED6A",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Processed_Data\\features_tfidf.npz",
+        "destination":  "Experiments\\Clustering\\dbscan\\Processed_Data\\features_tfidf.npz",
+        "bytes":  9300839,
+        "sha256":  "3BD5BFC094B04788BFF76919229867AB60BBF5B254600A3CF04ADC7971F3846C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Processed_Data\\processed_data.csv",
+        "destination":  "Experiments\\Clustering\\dbscan\\Processed_Data\\processed_data.csv",
+        "bytes":  172434264,
+        "sha256":  "65D02675B22772D001D63E50FDE43FA282512622FD5282D30DBD5272E06CCCA5",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Processed_Data\\summary.json",
+        "destination":  "Experiments\\Clustering\\dbscan\\Processed_Data\\summary.json",
+        "bytes":  1699,
+        "sha256":  "B4783A5D7BA64E91AF166BFEA0C0469DC6E6674F24B4D4E447BA7AAED3E063FB",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Processed_Data\\svd.joblib",
+        "destination":  "Experiments\\Clustering\\dbscan\\Processed_Data\\svd.joblib",
+        "bytes":  6401511,
+        "sha256":  "723F715AFC04969A54484A0691A256421F70150AEADBF0A64F03B76BF080FA1C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\dbscan\\Processed_Data\\tfidf.joblib",
+        "destination":  "Experiments\\Clustering\\dbscan\\Processed_Data\\tfidf.joblib",
+        "bytes":  870567,
+        "sha256":  "A11A9EF280F8403514D6B165B8752326B3C92F6D3606C6A39E78BD5583C32C1F",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\comparison.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\comparison.csv",
+        "bytes":  828,
+        "sha256":  "5B794253EB69D8DC7AAD77D4D5F28BF4DDA54E0A5D2264D7ACF4508564567FFD",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\HDBSCAN_RESEARCH_REPORT.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\HDBSCAN_RESEARCH_REPORT.json",
+        "bytes":  449250,
+        "sha256":  "26A338C6B2F504955A39105779110EA269E5958D96B01F9F90871D759177A5F2",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\input_audit.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\input_audit.json",
+        "bytes":  322,
+        "sha256":  "1ECB86F522EDF2903BCE893DE0130FEE3092C105F353F586FAD4BE61C1B52240",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Clustering\\config.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Clustering\\config.json",
+        "bytes":  674,
+        "sha256":  "E5738CE1EE1DC679758E750873100B486A14CF69D282DF88AEBCF25099170B7C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\approved_training_candidates.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\approved_training_candidates.csv",
+        "bytes":  359,
+        "sha256":  "41233595788CB5D12CECB47AF73DE6BCEA1C0A2F2BF6010BD2F07C622A58104C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\best_configuration.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\best_configuration.json",
+        "bytes":  826,
+        "sha256":  "7E7EACE3920A41351DEADA4E7B4099F94DCB618F7F2A749CBE5CA78EC06869F5",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\cluster_data.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\cluster_data.csv",
+        "bytes":  176744411,
+        "sha256":  "74EBB674EC5CB2FDFC2B306403272C83C4AFDBA6CDF7DAA9192A1BAE59BBEF89",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\cluster_label_review.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\cluster_label_review.csv",
+        "bytes":  2305,
+        "sha256":  "A5AB76C5AF781793FBF7CDA587C349DE58CC9152F3A8DE73202075CC944EA304",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\final_labels.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\final_labels.npy",
+        "bytes":  515592,
+        "sha256":  "69B29A8EAE4A56881BA1C983C54A3605EF991B725AA99EDC81B33FDEAE9A604B",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\hdbscan_original_labels.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\hdbscan_original_labels.npy",
+        "bytes":  515592,
+        "sha256":  "EC0119A67ADFB69DB6CEF0F85FE2BD771309B5C40ABC117C23146BA939BD9E9D",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\llm_label_requests.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\llm_label_requests.json",
+        "bytes":  424521,
+        "sha256":  "CC7FFE7D05FE0DF29298BF289BB8137A9EBAE2D500FBE3CF764228DE5F56DE8C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\noise_articles.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\noise_articles.csv",
+        "bytes":  28003417,
+        "sha256":  "846AF278D32BF6B90A40ADE7344EABF88A6CAEA2E1289DBE8EB238C387C9C85C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\parameter_experiments.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\parameter_experiments.csv",
+        "bytes":  8465,
+        "sha256":  "A3847F2E541A41529B75A3D1645FBEA20AA321E0203966C9F874C81269D843DF",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\recovered_articles_review.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\recovered_articles_review.csv",
+        "bytes":  778309,
+        "sha256":  "9E5A50B482C30087F781ACB027F7923AB99C80504CA2F79F0F6B293019DA1A00",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\representative_articles.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\representative_articles.csv",
+        "bytes":  283482,
+        "sha256":  "00E3A2E285A14EA9C396E4529EAEDF66DCE2E94FE6728D4CD446E5EB58CEFC6C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\summary.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Cluster_Data\\summary.json",
+        "bytes":  449250,
+        "sha256":  "26A338C6B2F504955A39105779110EA269E5958D96B01F9F90871D759177A5F2",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\figures\\cluster_sizes.png",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\figures\\cluster_sizes.png",
+        "bytes":  29365,
+        "sha256":  "8FFF8312F2CCC272D9F2B4338FBA06EFD047CE13114B458B0EBE268119F09657",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\figures\\noise_comparison.png",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\figures\\noise_comparison.png",
+        "bytes":  29156,
+        "sha256":  "28FF0061CCBFB9BF2E1BF0C56360F415293E0FF24C691BD7B329A802B545AC26",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\advanced_phase2_comparison.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\advanced_phase2_comparison.csv",
+        "bytes":  602,
+        "sha256":  "AC1C35D028DF919C287B6969AD09C6C9C3B6906204D9E0494A1B3BC0BA6725C0",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\HDBSCAN_ADVANCED_OPTIMISATION_REPORT.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\HDBSCAN_ADVANCED_OPTIMISATION_REPORT.json",
+        "bytes":  113901,
+        "sha256":  "3EADDBDA120C07EC01547D39B7B10D91E8BBCC7B5B5C133C1896934678A25A23",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\noise_umap_0.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\noise_umap_0.npy",
+        "bytes":  828568,
+        "sha256":  "DEA52B4EDBF7A5EBBFDD2BCD512C1C0E0228082EE8485C3EF599F1D966B25516",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\noise_umap_1.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\noise_umap_1.npy",
+        "bytes":  828568,
+        "sha256":  "15303054A301C495D955A314D2F61517C8430E3965895C6B48E636380B41E090",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\advanced_candidate_labels.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\advanced_candidate_labels.npy",
+        "bytes":  515592,
+        "sha256":  "913C2AFECC6FED4A361A21FD70022B452FC3B2029824A4C156FEF3A65B00ADF6",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\advanced_quality_validation.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\advanced_quality_validation.csv",
+        "bytes":  892,
+        "sha256":  "0C2DD732D11963B3112EDE92C0697F8D32564AF87D838D64E93E14FF6263E4BD",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\complete_failure_analysis.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\complete_failure_analysis.csv",
+        "bytes":  5035,
+        "sha256":  "B0B2B089DB5079DCE2CE72747712EC80796750D46174404F0E5232352EA385F0",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\failure_diagnostics.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\failure_diagnostics.csv",
+        "bytes":  4743,
+        "sha256":  "99205007C44B0084C6DD7096BD8947DA0924BF1E1237B62A00A4E6502F51565D",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\incremental_experiments.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\incremental_experiments.csv",
+        "bytes":  18197,
+        "sha256":  "CED7FD3E5FC0E5F529243B06FBE64285C54F0B469C9349CC9274D4C3475BE342",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\phase2_experiments.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\Cluster_Data\\phase2_experiments.csv",
+        "bytes":  11380,
+        "sha256":  "D9DA8F8F0A8436A08AD674DE802FFD91A808424804314B693C589394719B0288",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\figures\\01_existing_noise.png",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\figures\\01_existing_noise.png",
+        "bytes":  770845,
+        "sha256":  "8BD93672DE953E99EA3DCC4B109B08132F8DBE31BCB9F3E6F5F4AA99F683EF51",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\figures\\02_cluster_cohesion.png",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\figures\\02_cluster_cohesion.png",
+        "bytes":  29259,
+        "sha256":  "9B0ADE0F93AFDC24ADD319A2E0BE8DAA20FB8EF5838342B6C29C75E85A3E39C7",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\figures\\03_noise_umap.png",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\figures\\03_noise_umap.png",
+        "bytes":  60851,
+        "sha256":  "E333CDC65E6435E6009AF7A33BBA66EF627FB9EFFFEB9CD1698D37FE478049C5",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\figures\\advanced_hdbscan_optimisation.png",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\figures\\advanced_hdbscan_optimisation.png",
+        "bytes":  185808,
+        "sha256":  "BB0A9CBC14C581D2EBBC0BF765F3C94042038A38703FFA366711EA09288BBE47",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\hdbscan_cache\\.gitignore",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\phase2_20261201_133030_610843\\hdbscan_cache\\.gitignore",
+        "bytes":  39,
+        "sha256":  "7F7101D7FDDACFBF8DCCD9486F60AC90462C51B28B238284D293824DE3493BD2",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Preprocessing\\summary.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Preprocessing\\summary.json",
+        "bytes":  458,
+        "sha256":  "B2CB287318A7A193ED628227D737082AC4DAE4432BC133FC5EF92CF0B16FA719",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Processed_Data\\processed_data.csv",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Processed_Data\\processed_data.csv",
+        "bytes":  172885295,
+        "sha256":  "B86D301E199F919DC42EFFEAD9299FAEE7C0ABB4686248C46D2DA1A5FA6B576C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Processed_Data\\semantic_embeddings.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Processed_Data\\semantic_embeddings.npy",
+        "bytes":  98969216,
+        "sha256":  "7F5515BBE0B96F6A2E4C6C62CB6357E04848FC8F146C1FBFCF80AF3EA7B57690",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Processed_Data\\summary.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Processed_Data\\summary.json",
+        "bytes":  512,
+        "sha256":  "F42EBCC65B40FEE735A38E3522145D36FF7A1A2A380FC44A40EB65C4F26235C5",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\20261201_125129_309852\\Processed_Data\\umap_features.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\20261201_125129_309852\\Processed_Data\\umap_features.npy",
+        "bytes":  5154768,
+        "sha256":  "9F56AE1091FEDC6A058447E4AC714EB746B3DB2C4BA13BA79E4E39FECB1C790E",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\embeddings_4db4fbabe907e4453190ef7c.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\embeddings_4db4fbabe907e4453190ef7c.npy",
+        "bytes":  98969216,
+        "sha256":  "D65C20F9632956363CE507150EF49764441560F46E21F6FA918199134A334CFF",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\umap_4db4fbabe907e4453190ef7c_15_10_0.0_42.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\umap_4db4fbabe907e4453190ef7c_15_10_0.0_42.npy",
+        "bytes":  2577448,
+        "sha256":  "058FF971B01F7FBCD350797C08371DB15D2D26C146E568257FFB8C933D1468FD",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\umap_4db4fbabe907e4453190ef7c_50_15_0.0_42.npy",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\umap_4db4fbabe907e4453190ef7c_50_15_0.0_42.npy",
+        "bytes":  3866108,
+        "sha256":  "581140F939FA1CF15642FE0C3F8F0066DD9CD5960A1DF256E40FA40703A729F1",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\.gitignore",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\.gitignore",
+        "bytes":  39,
+        "sha256":  "7F7101D7FDDACFBF8DCCD9486F60AC90462C51B28B238284D293824DE3493BD2",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\func_code.py",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\func_code.py",
+        "bytes":  1203,
+        "sha256":  "AD6C164796AC429C2254F4B3A5B1D723D5FFFC9E85AD6D21157822D67FD86A29",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\b1c5eaaf45c035432f646c8dcb77d5b5\\metadata.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\b1c5eaaf45c035432f646c8dcb77d5b5\\metadata.json",
+        "bytes":  1069,
+        "sha256":  "F347DC069D61A2E944410414BCB4CB99115D31E06CD0469B8F1B54B7681D9059",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\b1c5eaaf45c035432f646c8dcb77d5b5\\output.pkl",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\b1c5eaaf45c035432f646c8dcb77d5b5\\output.pkl",
+        "bytes":  2062077,
+        "sha256":  "8D47AE439BA15D780EAA943E94070B3910AF98BB68F107ACE1CE3D49E90D2C30",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\bd49a2997ae1a88d9b4ce26547d5e6fe\\metadata.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\bd49a2997ae1a88d9b4ce26547d5e6fe\\metadata.json",
+        "bytes":  920,
+        "sha256":  "BBA7D2D5E3747B93C88E00931B85FA2BFBF9CF68EA0ED8E193CAEA40E1FF92EE",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\bd49a2997ae1a88d9b4ce26547d5e6fe\\output.pkl",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\bd49a2997ae1a88d9b4ce26547d5e6fe\\output.pkl",
+        "bytes":  2062077,
+        "sha256":  "0D00BF7C853720BB86E40A69B441003ED2EA54DC99F1B2716086989030A02C02",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\c6a6c3a3673de7526676f0ddffaef91f\\metadata.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\c6a6c3a3673de7526676f0ddffaef91f\\metadata.json",
+        "bytes":  1070,
+        "sha256":  "B9B95212DF873D3BF6F0990697577F85871DD7099D7E76A46A428D9C6DCBE637",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\c6a6c3a3673de7526676f0ddffaef91f\\output.pkl",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\c6a6c3a3673de7526676f0ddffaef91f\\output.pkl",
+        "bytes":  2062077,
+        "sha256":  "DF05D929A23900416ED61F4ED0AFA73966D9552FE058318FC7DD0FF47514145A",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\f5db50dad30cc52a7e574074a0da83f1\\metadata.json",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\f5db50dad30cc52a7e574074a0da83f1\\metadata.json",
+        "bytes":  920,
+        "sha256":  "CF58C96C5DC1A5AB432CAE3DA9E766ED3B979ED838B855C83199F5BD9AD0A0DC",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\f5db50dad30cc52a7e574074a0da83f1\\output.pkl",
+        "destination":  "Experiments\\Clustering\\hdbscan_research\\cache\\hierarchies\\joblib\\hdbscan\\hdbscan_\\_hdbscan_boruvka_kdtree\\f5db50dad30cc52a7e574074a0da83f1\\output.pkl",
+        "bytes":  2062077,
+        "sha256":  "B79F1FAD6CD7C016C75666CE8DFE7022024E9D7A8FBC49A47136B52198886A90",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Clustering\\config.json",
+        "destination":  "Experiments\\Clustering\\kmeans\\Clustering\\config.json",
+        "bytes":  532,
+        "sha256":  "C0FA6F2D03F232DEF1C7859145696A49BEA05ED2BC4ABD4367F240FF1D34B65D",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Clustering\\kmeans.joblib",
+        "destination":  "Experiments\\Clustering\\kmeans\\Clustering\\kmeans.joblib",
+        "bytes":  266139,
+        "sha256":  "1FF74A2A1160855825CA71BE95E685FD07F0646D70883E6DDF4257E02BC8A43A",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Cluster_Data\\approved_training_candidates.csv",
+        "destination":  "Experiments\\Clustering\\kmeans\\Cluster_Data\\approved_training_candidates.csv",
+        "bytes":  249,
+        "sha256":  "44D89B1CCD24EDB90B8A0E45739C322903DAC16703EF454C7DBBC6ED7FDA242E",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Cluster_Data\\cluster_data.csv",
+        "destination":  "Experiments\\Clustering\\kmeans\\Cluster_Data\\cluster_data.csv",
+        "bytes":  174620779,
+        "sha256":  "611A1E790E30F89EFEAD8E4A59ED07C32D5D1E57C1DF61989B97F231C37F10C7",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Cluster_Data\\cluster_label_review.csv",
+        "destination":  "Experiments\\Clustering\\kmeans\\Cluster_Data\\cluster_label_review.csv",
+        "bytes":  6972,
+        "sha256":  "3F601FA9BA5CCEF6F15E5D3E1E3E0F01CE595B1CFFD19EDFA906AB3F2A7A6DE1",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Cluster_Data\\cluster_profiles.csv",
+        "destination":  "Experiments\\Clustering\\kmeans\\Cluster_Data\\cluster_profiles.csv",
+        "bytes":  3908,
+        "sha256":  "1673D042C06A8684A707FD1AA6FBF8D2771E0F7FB888B723C21B84E7CFB6E122",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Cluster_Data\\label_suggestions.csv",
+        "destination":  "Experiments\\Clustering\\kmeans\\Cluster_Data\\label_suggestions.csv",
+        "bytes":  4702,
+        "sha256":  "907DA2443F44F8D9620C2949CE07E0691E6E7D5BC30A171E45E02C73494F8F06",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Cluster_Data\\parameter_experiments.csv",
+        "destination":  "Experiments\\Clustering\\kmeans\\Cluster_Data\\parameter_experiments.csv",
+        "bytes":  879,
+        "sha256":  "C627E92B16B5E81E1454FC81C8E0BAD820E0AB411287B769080774EA44E04426",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Cluster_Data\\representative_articles.csv",
+        "destination":  "Experiments\\Clustering\\kmeans\\Cluster_Data\\representative_articles.csv",
+        "bytes":  99884,
+        "sha256":  "AFA0E24FD31E5BC48AADD641136EB02CEA00ABE80C1CD25A653982E035C59A31",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Cluster_Data\\summary.json",
+        "destination":  "Experiments\\Clustering\\kmeans\\Cluster_Data\\summary.json",
+        "bytes":  27941,
+        "sha256":  "9D8343FB3C1D609FC8C9EDF346FFBA13F2F103296DE3368B1DEC349E27FB86C2",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\figures\\cluster_projection.png",
+        "destination":  "Experiments\\Clustering\\kmeans\\figures\\cluster_projection.png",
+        "bytes":  433795,
+        "sha256":  "75119C17171252815D280A4D1B2DA01331C70D0AAF105CC7AEDAFEF7F173A439",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\figures\\cluster_sizes.png",
+        "destination":  "Experiments\\Clustering\\kmeans\\figures\\cluster_sizes.png",
+        "bytes":  29277,
+        "sha256":  "B8252419E46E59DA331DB5365D52C7291B65881CA5AF52809A6AD5E1D523EEEB",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\figures\\elbow.png",
+        "destination":  "Experiments\\Clustering\\kmeans\\figures\\elbow.png",
+        "bytes":  35415,
+        "sha256":  "9462892647342DAD63DBA01081E9CE2DF29A142AAD048B39571C5086153173A2",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\figures\\silhouette_vs_k.png",
+        "destination":  "Experiments\\Clustering\\kmeans\\figures\\silhouette_vs_k.png",
+        "bytes":  34431,
+        "sha256":  "A8D791331A572A1F2D5E89B28BCE5266F4B4F8347A7FC54E098470197D1DFD5A",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\figures\\summary_lengths.png",
+        "destination":  "Experiments\\Clustering\\kmeans\\figures\\summary_lengths.png",
+        "bytes":  27027,
+        "sha256":  "FF20EE2BE26CDE2A0AF82ED7EAD9E31A3023E29E0F833750C1945BEA8BF74781",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\figures\\svd_variance.png",
+        "destination":  "Experiments\\Clustering\\kmeans\\figures\\svd_variance.png",
+        "bytes":  41320,
+        "sha256":  "869DDF4EF750F9CAC08DDF7817B76AF79074D919D9A6C3C775A631CC514D1745",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Preprocessing\\summary.json",
+        "destination":  "Experiments\\Clustering\\kmeans\\Preprocessing\\summary.json",
+        "bytes":  1549,
+        "sha256":  "DFC21A3778CA9DABE99DE78933F7F04CE34A06B41693EE54B06DFFB146C82174",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Processed_Data\\excluded_rows.csv",
+        "destination":  "Experiments\\Clustering\\kmeans\\Processed_Data\\excluded_rows.csv",
+        "bytes":  98739,
+        "sha256":  "8A2BD9DD678169286A3AEEF735E0E2C204C1D9E17756CBBFED85B2870927E540",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Processed_Data\\features_svd.npy",
+        "destination":  "Experiments\\Clustering\\kmeans\\Processed_Data\\features_svd.npy",
+        "bytes":  16494976,
+        "sha256":  "90ED42F3E31B1C60B8D79C414E6D259D939771CBC73AD7709D8BA0DB11B0ED6A",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Processed_Data\\features_tfidf.npz",
+        "destination":  "Experiments\\Clustering\\kmeans\\Processed_Data\\features_tfidf.npz",
+        "bytes":  9300839,
+        "sha256":  "3BD5BFC094B04788BFF76919229867AB60BBF5B254600A3CF04ADC7971F3846C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Processed_Data\\processed_data.csv",
+        "destination":  "Experiments\\Clustering\\kmeans\\Processed_Data\\processed_data.csv",
+        "bytes":  172434264,
+        "sha256":  "65D02675B22772D001D63E50FDE43FA282512622FD5282D30DBD5272E06CCCA5",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Processed_Data\\summary.json",
+        "destination":  "Experiments\\Clustering\\kmeans\\Processed_Data\\summary.json",
+        "bytes":  1549,
+        "sha256":  "DFC21A3778CA9DABE99DE78933F7F04CE34A06B41693EE54B06DFFB146C82174",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Processed_Data\\svd.joblib",
+        "destination":  "Experiments\\Clustering\\kmeans\\Processed_Data\\svd.joblib",
+        "bytes":  6401511,
+        "sha256":  "723F715AFC04969A54484A0691A256421F70150AEADBF0A64F03B76BF080FA1C",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans\\Processed_Data\\tfidf.joblib",
+        "destination":  "Experiments\\Clustering\\kmeans\\Processed_Data\\tfidf.joblib",
+        "bytes":  870567,
+        "sha256":  "BA014CE977D20EBE15946B490245F5B66E12DF89D66A493415405E66FDF8E209",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans_semantic\\20261202_130550_543948\\Clustering\\config.json",
+        "destination":  "Experiments\\Clustering\\kmeans_semantic\\20261202_130550_543948\\Clustering\\config.json",
+        "bytes":  764,
+        "sha256":  "3DC98A4D9D9DA04188E72669B4072FA6985AAEE6027292BB78201C4FDD20B690",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans_semantic\\20261202_130550_543948\\figures\\summary_lengths.png",
+        "destination":  "Experiments\\Clustering\\kmeans_semantic\\20261202_130550_543948\\figures\\summary_lengths.png",
+        "bytes":  21807,
+        "sha256":  "792A2ED127666DC6A1AC050F3E526E5D03B8CB86CBA4F55B85CEDCE4079FB6DC",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\kmeans_semantic\\20261202_130550_543948\\Processed_Data\\excluded_rows.csv",
+        "destination":  "Experiments\\Clustering\\kmeans_semantic\\20261202_130550_543948\\Processed_Data\\excluded_rows.csv",
+        "bytes":  2562855,
+        "sha256":  "673A388B4E096460283B33481ADAC346052E8BE3D5079D69898D93B073E3AFF8",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\semantic_embedding_cache\\model_80bc779a287dcbbc\\config.json",
+        "destination":  "Experiments\\Clustering\\semantic_embedding_cache\\model_80bc779a287dcbbc\\config.json",
+        "bytes":  775,
+        "sha256":  "23BDD110DB1C185EDEA8AAFEA963F2CD4F48512FFFC3911803625DB7CA2E51AA",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\semantic_embedding_cache\\model_80bc779a287dcbbc\\config_sentence_transformers.json",
+        "destination":  "Experiments\\Clustering\\semantic_embedding_cache\\model_80bc779a287dcbbc\\config_sentence_transformers.json",
+        "bytes":  295,
+        "sha256":  "AAE7688B1701D70FB3DD49BC445717D94D102D4491AE52BCF467BB90DE2E54D8",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\semantic_embedding_cache\\model_80bc779a287dcbbc\\model.safetensors",
+        "destination":  "Experiments\\Clustering\\semantic_embedding_cache\\model_80bc779a287dcbbc\\model.safetensors",
+        "bytes":  90864192,
+        "sha256":  "1377E9AF0CA0B016A9F2AA584D6FC71AB3EA6804FAE21EF9FB1416E2944057AC",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\semantic_embedding_cache\\model_80bc779a287dcbbc\\modules.json",
+        "destination":  "Experiments\\Clustering\\semantic_embedding_cache\\model_80bc779a287dcbbc\\modules.json",
+        "bytes":  448,
+        "sha256":  "5286260F53F0F5D318EB02F1565FD30F7EC7C6D305F41AD29E2BB3EC974046A6",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\semantic_embedding_cache\\model_80bc779a287dcbbc\\README.md",
+        "destination":  "Experiments\\Clustering\\semantic_embedding_cache\\model_80bc779a287dcbbc\\README.md",
+        "bytes":  10676,
+        "sha256":  "3FC756C24ADA7DA8EA723C13C19CBA30B02A4FB22F358CD5B9262EBA6A974A3B",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\semantic_embedding_cache\\model_80bc779a287dcbbc\\sentence_bert_config.json",
+        "destination":  "Experiments\\Clustering\\semantic_embedding_cache\\model_80bc779a287dcbbc\\sentence_bert_config.json",
+        "bytes":  250,
+        "sha256":  "5FEE3FCDC4A727FAD422F0FED0C867B0921EEFA9051DE221521956ED42EB4C19",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\semantic_embedding_cache\\model_80bc779a287dcbbc\\tokenizer.json",
+        "destination":  "Experiments\\Clustering\\semantic_embedding_cache\\model_80bc779a287dcbbc\\tokenizer.json",
+        "bytes":  711661,
+        "sha256":  "DA0E79933B9ED51798A3AE27893D3C5FA4A201126CEF75586296DF9B4D2C62A0",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\semantic_embedding_cache\\model_80bc779a287dcbbc\\tokenizer_config.json",
+        "destination":  "Experiments\\Clustering\\semantic_embedding_cache\\model_80bc779a287dcbbc\\tokenizer_config.json",
+        "bytes":  617,
+        "sha256":  "42EBC1A64FDA13E929AA09250A8A6E7833A8F8D1E414DDDF0FBADEEF1E0B1397",
+        "moved":  true
+    },
+    {
+        "original":  "Clustering_Experiments\\semantic_embedding_cache\\model_80bc779a287dcbbc\\1_Pooling\\config.json",
+        "destination":  "Experiments\\Clustering\\semantic_embedding_cache\\model_80bc779a287dcbbc\\1_Pooling\\config.json",
+        "bytes":  94,
+        "sha256":  "BB80272F7ADAD76CE93073C25E18113EE66BE1E91F60BCDD72AA41D05B28247E",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\News_Cluster_Labelling_Groq\\runs\\a6470c0d2d800ccd9e9c\\cluster_keywords.json",
+        "destination":  "Cluster_Data\\labeling_runs\\runs\\a6470c0d2d800ccd9e9c\\cluster_keywords.json",
+        "bytes":  3627,
+        "sha256":  "A059499AEDD8146799FD4716D35D19DD35AE7093789640922399B13E4348D08E",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\News_Cluster_Labelling_Groq\\runs\\a6470c0d2d800ccd9e9c\\discovery_samples.csv",
+        "destination":  "Cluster_Data\\labeling_runs\\runs\\a6470c0d2d800ccd9e9c\\discovery_samples.csv",
+        "bytes":  210502,
+        "sha256":  "3497A2BF0D6F54E3E9AF4E24AC47E7077384614BADA1726AD374FA2B5225A85B",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\News_Cluster_Labelling_Groq\\runs\\a6470c0d2d800ccd9e9c\\human_audit.csv",
+        "destination":  "Cluster_Data\\labeling_runs\\runs\\a6470c0d2d800ccd9e9c\\human_audit.csv",
+        "bytes":  200415,
+        "sha256":  "091B9A3A5A8D609BA2782EC9F3FA471C2966CD3A50DB96AB4FE829A68E943BD9",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\News_Cluster_Labelling_Groq\\runs\\a6470c0d2d800ccd9e9c\\identity.json",
+        "destination":  "Cluster_Data\\labeling_runs\\runs\\a6470c0d2d800ccd9e9c\\identity.json",
+        "bytes":  299,
+        "sha256":  "13D10FEC233CB282A994A33305F6EB70E9395F5A4B93449451B054C75633BC3E",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\count_non_english.py",
+        "destination":  "Clustering\\notebooks\\cluster_label\\count_non_english.py",
+        "bytes":  3865,
+        "sha256":  "8B187D1AABC35C40539907B7AC91489468B7BAA10DA7C217BE93098B05EAAECE",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\filter_non_english_original.py",
+        "destination":  "Clustering\\notebooks\\cluster_label\\filter_non_english_original.py",
+        "bytes":  5718,
+        "sha256":  "EBBF8AD46396CD28620801E7AC67FC53BEB3A96331268F4CC0009E179CCF4A86",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\News_Groq_Cluster_Labelling_13_Clusters.ipynb",
+        "destination":  "Clustering\\notebooks\\cluster_label\\News_Groq_Cluster_Labelling_13_Clusters.ipynb",
+        "bytes":  64872,
+        "sha256":  "F64E28ABE197A812810C6DDAF49117F2EB9AB834160072B36552DBD217728399",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\run_groq_labelling.py",
+        "destination":  "Clustering\\notebooks\\cluster_label\\run_groq_labelling.py",
+        "bytes":  3716,
+        "sha256":  "F931F43CCA7D12D53A39B3F12839DDC06C74F3925F7429A94A2DF3D457EAC0FB",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\test_cluster_labels.py",
+        "destination":  "Clustering\\notebooks\\cluster_label\\test_cluster_labels.py",
+        "bytes":  7803,
+        "sha256":  "5B8DF8BFBB9B7DAD5B3EC079BB3F478FB84702CD393A1E7922F571B08042BD15",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\cluster_label\\__pycache__\\count_non_english.cpython-313.pyc",
+        "destination":  "Clustering\\notebooks\\cluster_label\\__pycache__\\count_non_english.cpython-313.pyc",
+        "bytes":  5297,
+        "sha256":  "80E68029EC9DE46A0424CFC41D66AD61A99592A0E12D7A63AB789FB1663CA7B7",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\News_DBSCAN_Clustering.ipynb",
+        "destination":  "Clustering\\notebooks\\News_DBSCAN_Clustering.ipynb",
+        "bytes":  578031,
+        "sha256":  "77CBEBF58FA2C2F13247568CCC9FBB47999840A702179341BD99448F34E78BCA",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\News_HDBSCAN_Research_Advanced.ipynb",
+        "destination":  "Clustering\\notebooks\\News_HDBSCAN_Research_Advanced.ipynb",
+        "bytes":  999718,
+        "sha256":  "5BE79F4DEE4854FEF6CC678E8236AF507D9152D639494424EE000915E2DDCBF2",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\News_KMeans_Clustering.before_semantic_update.ipynb",
+        "destination":  "Clustering\\notebooks\\News_KMeans_Clustering.before_semantic_update.ipynb",
+        "bytes":  37434,
+        "sha256":  "B161B6BA9A72E263109326F55A4FA2A34233C35A660F631E89EF53C188872E1D",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\News_KMeans_Clustering.ipynb",
+        "destination":  "Clustering\\notebooks\\News_KMeans_Clustering.ipynb",
+        "bytes":  63855,
+        "sha256":  "BCDE25EEC29FD3567A35840E8757EEF2A39EC4AD8AE8088B1D5BBCBE53622EB1",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\news_semantic_helpers.py",
+        "destination":  "Clustering\\notebooks\\news_semantic_helpers.py",
+        "bytes":  17831,
+        "sha256":  "1D0D5E6DFAA6C8BDC927C0588CBFF167F734720E261D65A3C52A88359BF175A7",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\run_semantic_notebook.py",
+        "destination":  "Clustering\\notebooks\\run_semantic_notebook.py",
+        "bytes":  3260,
+        "sha256":  "65AF275DA0AA93241C2C0CBA7D283E4F9680709BB46349FEC80BBE882A3CA483",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\test_news_semantic_helpers.py",
+        "destination":  "Clustering\\notebooks\\test_news_semantic_helpers.py",
+        "bytes":  2615,
+        "sha256":  "94F80B8D9B0440590FF252888481DAA1B74D573A92E635AED0B5AE48D1B3D2FB",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\update_kmeans_notebook.py",
+        "destination":  "Clustering\\notebooks\\update_kmeans_notebook.py",
+        "bytes":  15379,
+        "sha256":  "6FFA5A3FEA3FE7F913BA344B69082FEE08B4CE504365897C298004D540B38243",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\__pycache__\\news_semantic_helpers.cpython-313.pyc",
+        "destination":  "Clustering\\notebooks\\__pycache__\\news_semantic_helpers.cpython-313.pyc",
+        "bytes":  31579,
+        "sha256":  "B7E7DA2B21229134EB6234E4FE7FA7BD8F088B012C92D7E2B2BC2D641C974466",
+        "moved":  true
+    },
+    {
+        "original":  "clustering_staging\\__pycache__\\test_news_semantic_helpers.cpython-313.pyc",
+        "destination":  "Clustering\\notebooks\\__pycache__\\test_news_semantic_helpers.cpython-313.pyc",
+        "bytes":  5571,
+        "sha256":  "43A47ACA149AE43FC8B1B7A16975FAE96178E3C4D8388DC0C507972AC20CF9D3",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model\\config.json",
+        "destination":  "Model\\config.json",
+        "bytes":  566,
+        "sha256":  "6F48DAFD56375180F34658BE341645BE504F73E2DD8612BEEEE9493391D2597C",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model\\dataset.py",
+        "destination":  "Model\\dataset.py",
+        "bytes":  922,
+        "sha256":  "AACB4BBC8D469B810B899230C6557A807B395A106A6F79C6AB827F877AE9E79B",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model\\eval.py",
+        "destination":  "Model\\eval.py",
+        "bytes":  2756,
+        "sha256":  "8A2BB5C3540935A566F2064ACE1887C582DC96F135B7E068CD2A9CBE809F8F20",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model\\main.py",
+        "destination":  "Model\\main.py",
+        "bytes":  2241,
+        "sha256":  "38C3AA8E90D30FBA8FAD595ECC7789C85DC05FC93BA6117F9BD439CC6B08A431",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model\\model.py",
+        "destination":  "Model\\model.py",
+        "bytes":  600,
+        "sha256":  "BB6487D8BC2F4523DA27C97FD06A200F6DC21EE57979E0EDA0F017AB05611C1A",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model\\test.py",
+        "destination":  "Model\\test.py",
+        "bytes":  1439,
+        "sha256":  "7ADBC188036413904225584C1F0DD02DF7A31737479D9369169D8C5E3A887487",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model\\train.py",
+        "destination":  "Model\\train.py",
+        "bytes":  2797,
+        "sha256":  "730C2CF6E0816F6FC6320FC34CD97BE64A21E2DAF60A7411BAFE3C47D01C1375",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model\\__init__.py",
+        "destination":  "Model\\__init__.py",
+        "bytes":  1,
+        "sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Preprocessing\\split.py",
+        "destination":  "Preprocessing\\split.py",
+        "bytes":  4658,
+        "sha256":  "5E01C6B3F88502BF8E4928038A69AFF9C7212FE0B0545223CA12DC467639932E",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Preprocessing\\__init__.py",
+        "destination":  "Preprocessing\\__init__.py",
+        "bytes":  1,
+        "sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Train-Test_Data\\.gitkeep",
+        "destination":  "Train-Test_Data\\.gitkeep",
+        "bytes":  1,
+        "sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model_Result\\.gitkeep",
+        "destination":  "Model_Result\\.gitkeep",
+        "bytes":  1,
+        "sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\Model_Result\\checkpoint\\.gitkeep",
+        "destination":  "Model_Result\\checkpoint\\.gitkeep",
+        "bytes":  1,
+        "sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\requirements.txt",
+        "destination":  "Model/requirements.txt",
+        "bytes":  113,
+        "sha256":  "6109999E22C656FAA2922B1E90BC430B53F86C666CB7A26637F1399E76ABF712",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\README.md",
+        "destination":  "Docs/TRAINING.md",
+        "bytes":  2456,
+        "sha256":  "B6E687463148B38B80C673FE7CA4BA22D3313B142BD292519E6DA96625EB7710",
+        "moved":  true
+    },
+    {
+        "original":  "training_phase\\.gitignore",
+        "destination":  "Docs/organization/original_training.gitignore",
+        "bytes":  188,
+        "sha256":  "BBC06BC65F767AB2C8BDCCBCE477DE84A853FF75CCB695F6E1510274D4F97B13",
+        "moved":  true
+    },
+    {
+        "original":  "__pycache__\\colab_t4_title_content_summarizer.cpython-39.pyc",
+        "destination":  "Archive\\bytecode_before_organization\\colab_t4_title_content_summarizer.cpython-39.pyc",
+        "bytes":  7481,
+        "sha256":  "48BBFA3E5AC9915059B7FC7591785C4B066FB168C209CAC708D7B946FCF8EA30",
+        "moved":  true
+    },
+    {
+        "original":  "__pycache__\\cpu_parallel_5_sentence_summarizer.cpython-39.pyc",
+        "destination":  "Archive\\bytecode_before_organization\\cpu_parallel_5_sentence_summarizer.cpython-39.pyc",
+        "bytes":  7251,
+        "sha256":  "B07E4DC877A4367A66C0FC918A37112104CE97AAC3DF4D3DB4EF9B2E3E088FC8",
+        "moved":  true
+    }
+]

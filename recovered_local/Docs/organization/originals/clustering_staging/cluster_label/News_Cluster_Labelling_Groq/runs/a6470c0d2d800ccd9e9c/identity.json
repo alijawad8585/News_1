@@ -1,0 +1,13 @@
+{
+  "version": "groq-label-v1",
+  "source": "bae66b3c5d0b50a2f0bbeb6912f3448b480f7549311d58147d1c34ed93e7822d",
+  "model": "openai/gpt-oss-120b",
+  "seed": 42,
+  "samples": 50,
+  "batch": 10,
+  "audit": 50,
+  "title_cap": 240,
+  "summary_cap": 1000,
+  "k": 13,
+  "max_completion": 2500
+}

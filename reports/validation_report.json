@@ -1,0 +1,17 @@
+{
+  "generated_utc": "2026-12-05T20:31:35.899198+00:00",
+  "checks": {
+    "json_validity": "passed: consolidated JSON reports and metadata parsed",
+    "dataset_exclusion": "passed: no excluded extensions found",
+    "originals_modified": "not_checked; recovery copied into a new folder",
+    "python_syntax": "passed: 82 local recovered Python files compiled",
+    "helper_tests": "blocked: numpy is not installed in the selected Python 3.9 environment",
+    "notebooks": "not_run",
+    "secret_pattern_scan": "passed: no common key patterns in text source files",
+    "drive_account": "passed: alijawad0000087@gmail.com",
+    "drive_notebook_download": "passed: 6 notebooks downloaded; 6 code extracts created",
+    "drive_code_extracts": "4 of 6 extracted files compile; 2 retain notebook-only Colab context (%pip/Colab imports) and the original notebooks remain authoritative",
+    "drive_download_exclusions": "passed: datasets, embeddings, checkpoints and weights skipped",
+    "full_training": "skipped by instruction"
+  }
+}

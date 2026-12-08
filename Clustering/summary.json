@@ -1,0 +1,52 @@
+{
+  "stage_id": 9,
+  "stage_name": "Clustering implementation",
+  "experiment_version": null,
+  "status": "partially_verified",
+  "objective": "Recover and preserve clustering experiments without copying article datasets.",
+  "methodology": {
+    "algorithm": "KMeans, DBSCAN, HDBSCAN and semantic embedding experiments",
+    "model": null,
+    "parameters": {}
+  },
+  "source_evidence": [
+    "recovered_local/Experiments/Clustering/dbscan/DBSCAN_COMPLETE_REPORT.json",
+    "recovered_local/Experiments/Clustering/hdbscan_research",
+    "recovered_local/Clustering/notebooks/news_semantic_helpers.py"
+  ],
+  "metrics": {
+    "note": "Metrics are preserved in source reports and are experiment-specific; no aggregate winner is asserted."
+  },
+  "objective": null,
+  "input": {
+    "dataset_reference": null,
+    "records": null,
+    "fields": []
+  },
+  "methodology": {
+    "algorithm": null,
+    "model": null,
+    "parameters": {}
+  },
+  "processing": {
+    "processed_records": null,
+    "successful_records": null,
+    "failed_records": null,
+    "removed_records": null,
+    "runtime_seconds": null
+  },
+  "output": {
+    "records": null,
+    "artifacts": []
+  },
+  "metrics": {},
+  "hardware": {
+    "gpu": null,
+    "cpu": null
+  },
+  "source_evidence": [],
+  "limitations": [
+    "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+  ],
+  "verification_status": "unverified"
+}

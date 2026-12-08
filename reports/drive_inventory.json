@@ -1,0 +1,20 @@
+{
+  "account": "alijawad0000087@gmail.com",
+  "profile_id": "114798400101278303723",
+  "verified_utc": "2026-12-06",
+  "searches": [
+    {
+      "query": "News_Article_Processing_Clustering_Classification_PRD",
+      "results": 3,
+      "files": [
+        {"id": "1_P93SS2-xI9eEXSb1JxH71JgBB5FTIlY", "title": "News_Article_Processing_Clustering_Classification_PRD.docx", "size_bytes": 51697, "status": "already_available_locally; no duplicate download"},
+        {"id": "1b46ZqNOS3_4H_eEFu-GEAHyZ9wnzpO1h", "title": "News_Article_Processing_Clustering_Classification_PRD.docx", "size_bytes": 51697, "status": "duplicate PRD; not downloaded"},
+        {"id": "16SsoV7sa1Fge70kWekiitL3_UjkNZp1Y", "title": "News_Article_Processing_Clustering_Classification_PRD.docx", "size_bytes": 51697, "status": "duplicate PRD; not downloaded"}
+      ]
+    }
+  ],
+  "policy": "CSV and dataset-equivalent files are excluded; original Drive files were not modified.",
+  "downloaded": 6,
+  "downloaded_scope": "Six verified project Colab notebooks; dataset files, embeddings, checkpoints and weights were intentionally skipped.",
+  "limitation": "This inventory covers the selected project notebooks recovered from Drive; excluded datasets and large artifacts remain in Drive and were not modified."
+}

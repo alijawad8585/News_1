@@ -1,0 +1,89 @@
+{
+  "created_at_utc": "2026-12-05T08:57:06.144485+00:00",
+  "updated_at_utc": "2026-12-05T11:54:41.056011+00:00",
+  "source_csv": "D:\\Ai_agent\\project\\BGE_K11_Merged_Final_K10 (1).csv",
+  "source_sha256_before": "274b9c7ee390713ccb7bad09ac55484b35a32c6670a7c5130d648085097344d9",
+  "source_sha256_after": "274b9c7ee390713ccb7bad09ac55484b35a32c6670a7c5130d648085097344d9",
+  "source_rows": 43891,
+  "sample_rows": 1000,
+  "completed_clusters": 10,
+  "requested_clusters": 10,
+  "assessed_articles": 1000,
+  "status": "COMPLETE",
+  "stop_reason": "Requested clusters completed.",
+  "config": {
+    "input_csv": "D:\\Ai_agent\\project\\BGE_K11_Merged_Final_K10 (1).csv",
+    "model": "openai/gpt-oss-120b",
+    "sample_per_cluster": 100,
+    "expected_clusters": 10,
+    "random_seed": 42,
+    "reasoning_effort": "medium",
+    "max_completion_tokens": 10000,
+    "max_retries": 5,
+    "max_rate_limit_wait_seconds": 300,
+    "fallback_batch_size": 25,
+    "prompt_version": "K10_INDEPENDENT_LOCAL_V1"
+  },
+  "usage": {
+    "prompt_tokens": 205196,
+    "completion_tokens": 126767,
+    "total_tokens": 331963
+  },
+  "successful_http_responses": 90,
+  "checkpoint_fingerprint": "a1dfece852c6e91bd0e943f92d7267f037bb31d513786c21244acc0ad9a8233c",
+  "sampling_method": "Python random.Random(seed + sorted cluster index).sample; source row order preserved before sampling.",
+  "limitations": [
+    "Only sampled articles assessed; the remaining source articles are not verified.",
+    "AI-assessed CORE percentages are sample statistics, not human-verified cluster purity.",
+    "Inferred names are independent suggestions; human taxonomy approval is pending.",
+    "This analysis does not fact-check news content."
+  ],
+  "source_info": {
+    "row_count": 43891,
+    "cluster_sizes": {
+      "2": 3905,
+      "4": 3562,
+      "7": 5172,
+      "8": 4183,
+      "0": 9544,
+      "1": 3382,
+      "9": 3412,
+      "3": 2252,
+      "5": 4182,
+      "6": 4297
+    },
+    "existing_labels": {
+      "2": [
+        "US Politics & Government"
+      ],
+      "4": [
+        "Entertainment & Culture"
+      ],
+      "7": [
+        "Pakistan Politics & Government"
+      ],
+      "8": [
+        "Business & Finance"
+      ],
+      "0": [
+        "Technology, AI & Cybersecurity"
+      ],
+      "1": [
+        "Science & Space"
+      ],
+      "9": [
+        "Crime & Public Safety"
+      ],
+      "3": [
+        "Shopping & Consumer Deals"
+      ],
+      "5": [
+        "Sports & Competitions"
+      ],
+      "6": [
+        "Health & Wellness"
+      ]
+    },
+    "empty_text_rows_excluded": 0
+  }
+}

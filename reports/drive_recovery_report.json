@@ -1,0 +1,18 @@
+{
+  "account": "alijawad0000087@gmail.com",
+  "profile_id": "114798400101278303723",
+  "downloaded_notebooks": 6,
+  "downloaded_files": [
+    "News_Project_Organiser_Colab (1).ipynb",
+    "News_KMeans_V3_60500_Transformer.ipynb",
+    "News_Groq_Cluster_Labelling_13_Clusters.ipynb",
+    "News_DeBERTa_V3_English_Only_Training (1).ipynb",
+    "DeBERTa_V3_Merged11_SoftWeighted_Training.ipynb",
+    "News_KMeans_Clustering_Only_K12_to_15.ipynb"
+  ],
+  "extracted_python_files": 6,
+  "destination": "notebooks/ and scripts/drive_extracted/",
+  "excluded": ["CSV datasets", "dataset archives", "large embeddings", "joblib checkpoints", "model weights"],
+  "syntax_note": "Two extracted scripts contain Colab magic commands or notebook-only execution context and are retained as source extracts; the original notebooks are authoritative.",
+  "original_drive_files_modified": false
+}

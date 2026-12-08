@@ -1,0 +1,79 @@
+{
+  "input_rows": 64550,
+  "nonempty_summaries": 64550,
+  "summary_characters_avg": 229.0710302091402,
+  "summary_characters_min": 37,
+  "summary_characters_max": 852,
+  "summary_quality_status": {
+    "passed": 64546,
+    "failed_too_short": 4
+  },
+  "summary_method": {
+    "bart_large_cnn_batched_bf16_greedy_max_5": 63752,
+    "bart_large_cnn_title_and_content_max_5_sentences": 798
+  },
+  "retained_rows": 64433,
+  "excluded_rows": 117,
+  "exclusion_reasons": {
+    "duplicate_title_summary": 112,
+    "failed_summary_quality": 4,
+    "zero_feature_vector": 1
+  },
+  "tfidf_shape": [
+    64433,
+    25000
+  ],
+  "svd_shape": [
+    64433,
+    64
+  ],
+  "explained_variance_ratio_sum": 0.06224316358566284,
+  "input_columns": [
+    "title",
+    "summary"
+  ],
+  "config": {
+    "algorithm": "dbscan",
+    "seed": 42,
+    "expected_rows": 64550,
+    "exclude_failed_quality": true,
+    "deduplicate": true,
+    "max_features": 25000,
+    "min_df": 3,
+    "max_df": 0.9,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "stop_words": "english",
+    "svd_components": 64,
+    "title_weight": 1,
+    "pilot_size": 3000,
+    "metric_sample": 2000,
+    "representatives_per_cluster": 8,
+    "threads": 4,
+    "min_samples_values": [
+      5,
+      10,
+      20
+    ],
+    "eps_quantiles": [
+      0.5,
+      0.7,
+      0.85,
+      0.95
+    ],
+    "eps_override": null,
+    "min_samples_override": null,
+    "max_graph_edges": 4000000,
+    "query_batch": 256,
+    "min_coverage": 0.3
+  },
+  "versions": {
+    "python": "3.13.3",
+    "sklearn": "1.9.0",
+    "numpy": "2.5.0",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0"
+  }
+}

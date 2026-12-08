@@ -1,0 +1,21 @@
+[
+  "Scraping/main.py",
+  "Scraping/legacy/scrape.py",
+  "Scraping/check.py",
+  "Data_Clean/main.py",
+  "Preprocessing/split.py",
+  "Model/config.json",
+  "Clustering/notebooks/cluster_label/News_Groq_Cluster_Labelling_13_Clusters.ipynb",
+  "Clustering/notebooks/legacy/News_KMeans_Clustering.ipynb",
+  "Clustering/notebooks/News_DBSCAN_Clustering.ipynb",
+  "Clustering/notebooks/News_HDBSCAN_Research_Advanced.ipynb",
+  "Clustering/notebooks/News_KMeans_Clustering.before_semantic_update.ipynb",
+  "Clustering/notebooks/News_KMeans_Clustering.ipynb",
+  "Clustering/notebooks/News_KMeans_V3_60500_Transformer.ipynb",
+  "Clustering/notebooks/update_kmeans_notebook.py",
+  "Clustering/notebooks/cluster_label/count_non_english.py",
+  "Clustering/notebooks/cluster_label/filter_non_english_original.py",
+  "Clustering/notebooks/cluster_label/test_cluster_labels.py",
+  "Docs/TRAINING.md",
+  ".vscode/settings.json"
+]

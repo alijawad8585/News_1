@@ -1,0 +1,35 @@
+{
+  "algorithm": "kmeans",
+  "seed": 42,
+  "expected_rows": 64550,
+  "target_rows": 60500,
+  "exclude_failed_quality": true,
+  "deduplicate": true,
+  "min_summary_words": 12,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_batch_size": 64,
+  "embedding_chunk_rows": 1024,
+  "normalize_embeddings": true,
+  "pilot_size": 12000,
+  "metric_sample": 2000,
+  "representatives_per_cluster": 8,
+  "threads": 12,
+  "cpu_plan": {
+    "logical_cpus": 12,
+    "physical_cores": 10,
+    "embedding_workers": 1,
+    "threads_per_worker": 12,
+    "available_ram_gb": 0.72
+  },
+  "k_values": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "k_override": null,
+  "n_init": 10,
+  "outlier_mad_multiplier": 3.5
+}

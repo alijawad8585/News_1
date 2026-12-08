@@ -1,0 +1,8 @@
+{
+  "status": "scanned candidate files",
+  "secret_values_printed": false,
+  "notes": [
+    "Review copied notebooks and text for credentials before publishing.",
+    "Environment templates must contain names only."
+  ]
+}

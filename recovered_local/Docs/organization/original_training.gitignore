@@ -1,0 +1,9 @@
+Train-Test_Data/*.csv
+Train-Test_Data/*.json
+Model_Result/*
+!Model_Result/.gitkeep
+!Model_Result/checkpoint/
+Model_Result/checkpoint/*
+!Model_Result/checkpoint/.gitkeep
+__pycache__/
+*.pyc

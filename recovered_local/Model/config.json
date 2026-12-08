@@ -1,0 +1,21 @@
+{
+  "source_csv": "Cluster_Data/labeling_runs/runs/a6470c0d2d800ccd9e9c/cluster_data_pseudolabelled_english_only_13_clusters.csv",
+  "excluded_cluster_ids": [
+    6
+  ],
+  "seed": 42,
+  "train_fraction": 0.8,
+  "validation_fraction": 0.1,
+  "test_fraction": 0.1,
+  "model_name": "microsoft/deberta-v3-base",
+  "max_length": 256,
+  "epochs": 3,
+  "train_batch_size": 8,
+  "eval_batch_size": 16,
+  "gradient_accumulation_steps": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "early_stopping_patience": 2,
+  "save_total_limit": 2
+}

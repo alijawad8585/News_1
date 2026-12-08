@@ -1,0 +1,13 @@
+{
+  "input_csv": "D:\\Ai_agent\\project\\BGE_K11_Merged_Final_K10 (1).csv",
+  "model": "openai/gpt-oss-120b",
+  "sample_per_cluster": 100,
+  "expected_clusters": 10,
+  "random_seed": 42,
+  "reasoning_effort": "medium",
+  "max_completion_tokens": 10000,
+  "max_retries": 5,
+  "max_rate_limit_wait_seconds": 300,
+  "fallback_batch_size": 25,
+  "prompt_version": "K10_INDEPENDENT_LOCAL_V1"
+}

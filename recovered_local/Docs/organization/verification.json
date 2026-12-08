@@ -1,0 +1,360 @@
+{
+  "verified_on": "2026-12-03",
+  "moved_files": 175,
+  "unchanged_moved_files_verified": 157,
+  "path_updated_files": [
+    ".vscode/settings.json",
+    "Clustering/notebooks/News_DBSCAN_Clustering.ipynb",
+    "Clustering/notebooks/News_HDBSCAN_Research_Advanced.ipynb",
+    "Clustering/notebooks/News_KMeans_Clustering.before_semantic_update.ipynb",
+    "Clustering/notebooks/News_KMeans_Clustering.ipynb",
+    "Clustering/notebooks/News_KMeans_V3_60500_Transformer.ipynb",
+    "Clustering/notebooks/cluster_label/News_Groq_Cluster_Labelling_13_Clusters.ipynb",
+    "Clustering/notebooks/cluster_label/count_non_english.py",
+    "Clustering/notebooks/cluster_label/filter_non_english_original.py",
+    "Clustering/notebooks/cluster_label/test_cluster_labels.py",
+    "Clustering/notebooks/legacy/News_KMeans_Clustering.ipynb",
+    "Clustering/notebooks/update_kmeans_notebook.py",
+    "Data_Clean/main.py",
+    "Docs/TRAINING.md",
+    "Model/config.json",
+    "Preprocessing/split.py",
+    "Scraping/check.py",
+    "Scraping/legacy/scrape.py",
+    "Scraping/main.py"
+  ],
+  "python_syntax_passed": [
+    "Scraping/check.py",
+    "Scraping/main.py",
+    "Scraping/legacy/scrape.py",
+    "Data_Clean/augment_clean_articles.py",
+    "Data_Clean/main.py",
+    "Data_Clean/prepare_clean_articles.py",
+    "Data_Clean/standardize_missing_values.py",
+    "Data_Clean/verify_clean_csv.py",
+    "Preprocessing/create_real_training_csv.py",
+    "Preprocessing/enforce_summary_sentence_limit.py",
+    "Preprocessing/export_summaries_to_json.py",
+    "Preprocessing/split.py",
+    "Preprocessing/summarizer.py",
+    "Preprocessing/__init__.py",
+    "Preprocessing/colab/colab_t4_title_content_summarizer.py",
+    "Clustering/notebooks/news_semantic_helpers.py",
+    "Clustering/notebooks/run_semantic_notebook.py",
+    "Clustering/notebooks/test_news_semantic_helpers.py",
+    "Clustering/notebooks/update_kmeans_notebook.py",
+    "Clustering/notebooks/cluster_label/count_non_english.py",
+    "Clustering/notebooks/cluster_label/filter_non_english_original.py",
+    "Clustering/notebooks/cluster_label/run_groq_labelling.py",
+    "Clustering/notebooks/cluster_label/test_cluster_labels.py",
+    "Model/dataset.py",
+    "Model/eval.py",
+    "Model/main.py",
+    "Model/model.py",
+    "Model/test.py",
+    "Model/train.py",
+    "Model/__init__.py",
+    "Tools/repair_organized_paths.py",
+    "Tools/verify_organization.py"
+  ],
+  "notebooks_checked": [
+    "Preprocessing/colab/colab_summarize_articles.ipynb",
+    "Clustering/notebooks/News_DBSCAN_Clustering.ipynb",
+    "Clustering/notebooks/News_HDBSCAN_Research_Advanced.ipynb",
+    "Clustering/notebooks/News_KMeans_Clustering.before_semantic_update.ipynb",
+    "Clustering/notebooks/News_KMeans_Clustering.ipynb",
+    "Clustering/notebooks/News_KMeans_V3_60500_Transformer.ipynb",
+    "Clustering/notebooks/cluster_label/News_Groq_Cluster_Labelling_13_Clusters.ipynb",
+    "Clustering/notebooks/legacy/News_KMeans_Clustering.ipynb"
+  ],
+  "issues": [],
+  "datasets": [
+    {
+      "path": "Scraper_Data/scrapped_data.csv",
+      "bytes": 128573465,
+      "columns": [
+        "title",
+        "publish_date",
+        "author",
+        "content",
+        "link",
+        "scraped_at",
+        "status",
+        "error"
+      ],
+      "counts": {
+        "rows": 29939,
+        "status:not_found": 243,
+        "status:success": 24855,
+        "status:failed": 4841
+      },
+      "missing_by_column": {
+        "title": 5084,
+        "publish_date": 6596,
+        "author": 16091,
+        "content": 5084,
+        "error": 24855
+      }
+    },
+    {
+      "path": "Scraper_Data/intermediate/new_data.csv",
+      "bytes": 126419956,
+      "columns": [
+        "title",
+        "publish_date",
+        "author",
+        "content",
+        "link",
+        "scraped_at",
+        "status",
+        "error"
+      ],
+      "counts": {
+        "rows": 33184,
+        "status:success": 24332,
+        "status:not_found": 321,
+        "status:failed": 8531
+      },
+      "missing_by_column": {
+        "publish_date": 10813,
+        "author": 17608,
+        "error": 24332,
+        "title": 8861,
+        "content": 8852
+      }
+    },
+    {
+      "path": "Scraper_Data/intermediate/new_data_all_combined.csv",
+      "bytes": 590123293,
+      "columns": [
+        "title",
+        "publish_date",
+        "author",
+        "content",
+        "link",
+        "scraped_at",
+        "status",
+        "error",
+        "source",
+        "origin",
+        "time"
+      ],
+      "counts": {
+        "rows": 63731,
+        "status:success": 24332,
+        "status:not_found": 321,
+        "status:failed": 8531,
+        "status:": 30547
+      },
+      "missing_by_column": {
+        "publish_date": 41360,
+        "author": 17609,
+        "error": 54879,
+        "source": 33184,
+        "origin": 33184,
+        "time": 33184,
+        "title": 8861,
+        "content": 8852,
+        "link": 30547,
+        "scraped_at": 30547,
+        "status": 30547
+      }
+    },
+    {
+      "path": "Clean_Data/clean_data.csv",
+      "bytes": 112846532,
+      "columns": [
+        "title",
+        "publish_date",
+        "author",
+        "content",
+        "link",
+        "scraped_at",
+        "status",
+        "error"
+      ],
+      "counts": {
+        "rows": 22604,
+        "status:success": 22604
+      },
+      "missing_by_column": {
+        "publish_date": 1719,
+        "author": 8395,
+        "error": 22604
+      }
+    },
+    {
+      "path": "Processed_Data/summarized_data.csv",
+      "bytes": 528397680,
+      "columns": [
+        "title",
+        "publish_date",
+        "author",
+        "content",
+        "link",
+        "scraped_at",
+        "source",
+        "summary",
+        "summary_method",
+        "summary_quality_status"
+      ],
+      "counts": {
+        "rows": 64550,
+        "summary_quality_status:passed": 64546,
+        "summary_quality_status:failed_too_short": 4
+      },
+      "missing_by_column": {
+        "author": 16458,
+        "publish_date": 17083
+      }
+    },
+    {
+      "path": "Experiments/Clustering/kmeans/Processed_Data/processed_data.csv",
+      "bytes": 172434264,
+      "columns": [
+        "source_row",
+        "feature_row",
+        "title",
+        "publish_date",
+        "author",
+        "link",
+        "scraped_at",
+        "source",
+        "summary",
+        "summary_method",
+        "summary_quality_status",
+        "title_clean",
+        "summary_clean",
+        "model_text",
+        "feature_file"
+      ],
+      "counts": {
+        "rows": 64433,
+        "summary_quality_status:passed": 64433
+      },
+      "missing_by_column": {
+        "author": 16402,
+        "publish_date": 17061
+      }
+    },
+    {
+      "path": "Experiments/Clustering/kmeans/Cluster_Data/cluster_data.csv",
+      "bytes": 174620779,
+      "columns": [
+        "source_row",
+        "feature_row",
+        "title",
+        "publish_date",
+        "author",
+        "link",
+        "scraped_at",
+        "source",
+        "summary",
+        "summary_method",
+        "summary_quality_status",
+        "title_clean",
+        "summary_clean",
+        "model_text",
+        "feature_file",
+        "centroid_distance",
+        "review_outlier",
+        "is_core",
+        "cluster_id",
+        "review_status",
+        "cluster_label"
+      ],
+      "counts": {
+        "rows": 64433,
+        "summary_quality_status:passed": 64433,
+        "review_status:pending": 64433
+      },
+      "missing_by_column": {
+        "cluster_label": 64433,
+        "author": 16402,
+        "publish_date": 17061
+      }
+    },
+    {
+      "path": "Experiments/Clustering/dbscan/Cluster_Data/cluster_data.csv",
+      "bytes": 173836378,
+      "columns": [
+        "source_row",
+        "feature_row",
+        "title",
+        "publish_date",
+        "author",
+        "link",
+        "scraped_at",
+        "source",
+        "summary",
+        "summary_method",
+        "summary_quality_status",
+        "title_clean",
+        "summary_clean",
+        "model_text",
+        "feature_file",
+        "is_core",
+        "review_outlier",
+        "cluster_id",
+        "review_status",
+        "cluster_label"
+      ],
+      "counts": {
+        "rows": 64433,
+        "summary_quality_status:passed": 64433,
+        "review_status:pending": 40569,
+        "review_status:noise": 23864
+      },
+      "missing_by_column": {
+        "cluster_label": 64433,
+        "author": 16402,
+        "publish_date": 17061
+      }
+    }
+  ],
+  "required_folders_present": {
+    "Scraper_Data": true,
+    "Clean_Data": true,
+    "Processed_Data": true,
+    "Cluster_Data": true,
+    "Train-Test_Data": true,
+    "Model_Result": true,
+    "Scraping": true,
+    "Data_Clean": true,
+    "Preprocessing": true,
+    "Clustering": true,
+    "Model": true
+  },
+  "missing_prd_files": [
+    "Scraper_Data/summary.json",
+    "Clean_Data/summary.json",
+    "Processed_Data/processed_data.csv",
+    "Processed_Data/summary.json",
+    "Cluster_Data/cluster_data.csv",
+    "Cluster_Data/summary.json",
+    "Train-Test_Data/train.csv",
+    "Train-Test_Data/test.csv",
+    "Train-Test_Data/val.csv",
+    "Train-Test_Data/summary.json",
+    "Model_Result/train.log",
+    "Model_Result/test.log",
+    "Model_Result/test_report.txt",
+    "Model_Result/best_model.pt",
+    "Scraping/utils.py",
+    "Scraping/feeds.py",
+    "Scraping/selenium_scraper.py",
+    "Scraping/request_scraper.py",
+    "Scraping/config.json",
+    "Data_Clean/utils.py",
+    "Data_Clean/config.json",
+    "Preprocessing/main.py",
+    "Preprocessing/features.py",
+    "Preprocessing/config.json",
+    "Clustering/main.py",
+    "Clustering/cluster.py",
+    "Clustering/eval_cluster.py",
+    "Clustering/label_cluster.py",
+    "Clustering/utils.py",
+    "Clustering/config.json"
+  ]
+}

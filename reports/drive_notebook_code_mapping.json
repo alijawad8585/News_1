@@ -1,0 +1,36 @@
+{
+  "account": "alijawad0000087@gmail.com",
+  "files": [
+    {
+      "notebook": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\notebooks\\06_clustering\\drive_News_KMeans_Clustering_Only_K12_to_15.ipynb",
+      "python": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\scripts\\drive_extracted\\notebooks\\drive_News_KMeans_Clustering_Only_K12_to_15.py",
+      "code_cells": 12
+    },
+    {
+      "notebook": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\notebooks\\06_clustering\\drive_News_KMeans_V3_60500_Transformer.ipynb",
+      "python": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\scripts\\drive_extracted\\notebooks\\drive_News_KMeans_V3_60500_Transformer.py",
+      "code_cells": 11
+    },
+    {
+      "notebook": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\notebooks\\06_clustering\\drive_News_Project_Organiser_Colab_1.ipynb",
+      "python": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\scripts\\drive_extracted\\notebooks\\drive_News_Project_Organiser_Colab_1.py",
+      "code_cells": 1
+    },
+    {
+      "notebook": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\notebooks\\07_labeling\\drive_News_Groq_Cluster_Labelling_13_Clusters.ipynb",
+      "python": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\scripts\\drive_extracted\\notebooks\\drive_News_Groq_Cluster_Labelling_13_Clusters.py",
+      "code_cells": 13
+    },
+    {
+      "notebook": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\notebooks\\08_training\\drive_DeBERTa_V3_Merged11_SoftWeighted_Training.ipynb",
+      "python": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\scripts\\drive_extracted\\notebooks\\drive_DeBERTa_V3_Merged11_SoftWeighted_Training.py",
+      "code_cells": 10
+    },
+    {
+      "notebook": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\notebooks\\08_training\\drive_News_DeBERTa_V3_English_Only_Training_1.ipynb",
+      "python": "D:\\Ai_agent\\project\\News_Classification_Complete_Project\\scripts\\drive_extracted\\notebooks\\drive_News_DeBERTa_V3_English_Only_Training_1.py",
+      "code_cells": 11
+    }
+  ],
+  "secret_values_redacted": true
+}

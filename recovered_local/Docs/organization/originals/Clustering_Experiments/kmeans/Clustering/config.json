@@ -1,0 +1,32 @@
+{
+  "algorithm": "kmeans",
+  "seed": 42,
+  "expected_rows": 64550,
+  "exclude_failed_quality": true,
+  "deduplicate": true,
+  "max_features": 25000,
+  "min_df": 3,
+  "max_df": 0.9,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "stop_words": "english",
+  "svd_components": 64,
+  "title_weight": 1,
+  "pilot_size": 10000,
+  "metric_sample": 2000,
+  "representatives_per_cluster": 8,
+  "threads": 4,
+  "k_values": [
+    5,
+    8,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "k_override": null,
+  "n_init": 5
+}

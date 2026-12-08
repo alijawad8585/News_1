@@ -1,0 +1,38 @@
+{
+  "stage_id": 7,
+  "stage_name": "Cleaning implementation",
+  "experiment_version": null,
+  "status": "unverified",
+  "objective": null,
+  "input": {
+    "dataset_reference": null,
+    "records": null,
+    "fields": []
+  },
+  "methodology": {
+    "algorithm": null,
+    "model": null,
+    "parameters": {}
+  },
+  "processing": {
+    "processed_records": null,
+    "successful_records": null,
+    "failed_records": null,
+    "removed_records": null,
+    "runtime_seconds": null
+  },
+  "output": {
+    "records": null,
+    "artifacts": []
+  },
+  "metrics": {},
+  "hardware": {
+    "gpu": null,
+    "cpu": null
+  },
+  "source_evidence": [],
+  "limitations": [
+    "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+  ],
+  "verification_status": "unverified"
+}

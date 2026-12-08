@@ -1,0 +1,362 @@
+{
+  "generated_utc": "2026-12-05T20:31:35.898039+00:00",
+  "project": "End-to-End News Article Processing, Clustering, and Classification Pipeline",
+  "drive_account": "alijawad0000087@gmail.com",
+  "stages": [
+    {
+      "stage_id": 1,
+      "stage_name": "Data Scraping",
+      "experiment_version": null,
+      "status": "unverified",
+      "objective": null,
+      "input": {
+        "dataset_reference": null,
+        "records": null,
+        "fields": []
+      },
+      "methodology": {
+        "algorithm": null,
+        "model": null,
+        "parameters": {}
+      },
+      "processing": {
+        "processed_records": null,
+        "successful_records": null,
+        "failed_records": null,
+        "removed_records": null,
+        "runtime_seconds": null
+      },
+      "output": {
+        "records": null,
+        "artifacts": []
+      },
+      "metrics": {},
+      "hardware": {
+        "gpu": null,
+        "cpu": null
+      },
+      "source_evidence": [],
+      "limitations": [
+        "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+      ],
+      "verification_status": "unverified"
+    },
+    {
+      "stage_id": 2,
+      "stage_name": "Data Cleaning",
+      "experiment_version": null,
+      "status": "unverified",
+      "objective": null,
+      "input": {
+        "dataset_reference": null,
+        "records": null,
+        "fields": []
+      },
+      "methodology": {
+        "algorithm": null,
+        "model": null,
+        "parameters": {}
+      },
+      "processing": {
+        "processed_records": null,
+        "successful_records": null,
+        "failed_records": null,
+        "removed_records": null,
+        "runtime_seconds": null
+      },
+      "output": {
+        "records": null,
+        "artifacts": []
+      },
+      "metrics": {},
+      "hardware": {
+        "gpu": null,
+        "cpu": null
+      },
+      "source_evidence": [],
+      "limitations": [
+        "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+      ],
+      "verification_status": "unverified"
+    },
+    {
+      "stage_id": 3,
+      "stage_name": "Article Summarization",
+      "experiment_version": null,
+      "status": "unverified",
+      "objective": null,
+      "input": {
+        "dataset_reference": null,
+        "records": null,
+        "fields": []
+      },
+      "methodology": {
+        "algorithm": null,
+        "model": null,
+        "parameters": {}
+      },
+      "processing": {
+        "processed_records": null,
+        "successful_records": null,
+        "failed_records": null,
+        "removed_records": null,
+        "runtime_seconds": null
+      },
+      "output": {
+        "records": null,
+        "artifacts": []
+      },
+      "metrics": {},
+      "hardware": {
+        "gpu": null,
+        "cpu": null
+      },
+      "source_evidence": [],
+      "limitations": [
+        "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+      ],
+      "verification_status": "unverified"
+    },
+    {
+      "stage_id": 4,
+      "stage_name": "Processed Data Preparation",
+      "experiment_version": null,
+      "status": "unverified",
+      "objective": null,
+      "input": {
+        "dataset_reference": null,
+        "records": null,
+        "fields": []
+      },
+      "methodology": {
+        "algorithm": null,
+        "model": null,
+        "parameters": {}
+      },
+      "processing": {
+        "processed_records": null,
+        "successful_records": null,
+        "failed_records": null,
+        "removed_records": null,
+        "runtime_seconds": null
+      },
+      "output": {
+        "records": null,
+        "artifacts": []
+      },
+      "metrics": {},
+      "hardware": {
+        "gpu": null,
+        "cpu": null
+      },
+      "source_evidence": [],
+      "limitations": [
+        "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+      ],
+      "verification_status": "unverified"
+    },
+    {
+      "stage_id": 5,
+      "stage_name": "Feature Engineering and Embeddings",
+      "experiment_version": null,
+      "status": "unverified",
+      "objective": null,
+      "input": {
+        "dataset_reference": null,
+        "records": null,
+        "fields": []
+      },
+      "methodology": {
+        "algorithm": null,
+        "model": null,
+        "parameters": {}
+      },
+      "processing": {
+        "processed_records": null,
+        "successful_records": null,
+        "failed_records": null,
+        "removed_records": null,
+        "runtime_seconds": null
+      },
+      "output": {
+        "records": null,
+        "artifacts": []
+      },
+      "metrics": {},
+      "hardware": {
+        "gpu": null,
+        "cpu": null
+      },
+      "source_evidence": [],
+      "limitations": [
+        "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+      ],
+      "verification_status": "unverified"
+    },
+    {
+      "stage_id": 6,
+      "stage_name": "Clustering",
+      "experiment_version": null,
+      "status": "unverified",
+      "objective": null,
+      "input": {
+        "dataset_reference": null,
+        "records": null,
+        "fields": []
+      },
+      "methodology": {
+        "algorithm": null,
+        "model": null,
+        "parameters": {}
+      },
+      "processing": {
+        "processed_records": null,
+        "successful_records": null,
+        "failed_records": null,
+        "removed_records": null,
+        "runtime_seconds": null
+      },
+      "output": {
+        "records": null,
+        "artifacts": []
+      },
+      "metrics": {},
+      "hardware": {
+        "gpu": null,
+        "cpu": null
+      },
+      "source_evidence": [],
+      "limitations": [
+        "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+      ],
+      "verification_status": "unverified"
+    },
+    {
+      "stage_id": 7,
+      "stage_name": "Cluster Labeling",
+      "experiment_version": null,
+      "status": "unverified",
+      "objective": null,
+      "input": {
+        "dataset_reference": null,
+        "records": null,
+        "fields": []
+      },
+      "methodology": {
+        "algorithm": null,
+        "model": null,
+        "parameters": {}
+      },
+      "processing": {
+        "processed_records": null,
+        "successful_records": null,
+        "failed_records": null,
+        "removed_records": null,
+        "runtime_seconds": null
+      },
+      "output": {
+        "records": null,
+        "artifacts": []
+      },
+      "metrics": {},
+      "hardware": {
+        "gpu": null,
+        "cpu": null
+      },
+      "source_evidence": [],
+      "limitations": [
+        "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+      ],
+      "verification_status": "unverified"
+    },
+    {
+      "stage_id": 8,
+      "stage_name": "Model Training",
+      "experiment_version": null,
+      "status": "unverified",
+      "objective": null,
+      "input": {
+        "dataset_reference": null,
+        "records": null,
+        "fields": []
+      },
+      "methodology": {
+        "algorithm": null,
+        "model": null,
+        "parameters": {}
+      },
+      "processing": {
+        "processed_records": null,
+        "successful_records": null,
+        "failed_records": null,
+        "removed_records": null,
+        "runtime_seconds": null
+      },
+      "output": {
+        "records": null,
+        "artifacts": []
+      },
+      "metrics": {},
+      "hardware": {
+        "gpu": null,
+        "cpu": null
+      },
+      "source_evidence": [],
+      "limitations": [
+        "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+      ],
+      "verification_status": "unverified"
+    },
+    {
+      "stage_id": 9,
+      "stage_name": "Evaluation and Iteration",
+      "experiment_version": null,
+      "status": "unverified",
+      "objective": null,
+      "input": {
+        "dataset_reference": null,
+        "records": null,
+        "fields": []
+      },
+      "methodology": {
+        "algorithm": null,
+        "model": null,
+        "parameters": {}
+      },
+      "processing": {
+        "processed_records": null,
+        "successful_records": null,
+        "failed_records": null,
+        "removed_records": null,
+        "runtime_seconds": null
+      },
+      "output": {
+        "records": null,
+        "artifacts": []
+      },
+      "metrics": {},
+      "hardware": {
+        "gpu": null,
+        "cpu": null
+      },
+      "source_evidence": [],
+      "limitations": [
+        "Dataset files were intentionally excluded. Populate counts from source manifests when available."
+      ],
+      "verification_status": "unverified"
+    }
+  ],
+  "model_versions": {
+    "V1": "unverified",
+    "V2": "unverified",
+    "V3": "unverified"
+  },
+  "datasets_excluded": true,
+  "source_policy": "Preserve originals; no CSV or dataset-equivalent artifacts copied/generated.",
+  "limitations": [
+    "Drive selective download not verified in this run",
+    "No independent V1/V2/V3 training evidence",
+    "No classifier checkpoints or test reports verified"
+  ],
+  "prd_compliance": "see docs/PRD_COMPLIANCE.md"
+}
